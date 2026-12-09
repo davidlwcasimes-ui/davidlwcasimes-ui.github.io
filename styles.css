@@ -250,3 +250,8 @@ section.band{border-top:0;background:var(--paper-2);margin:0 calc(50% - 50vw);pa
 .band-in{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
 section.band + section{border-top:0}
 section.flush{border-top:0;padding-top:clamp(24px,4vw,56px)}
+
+/* Dec 2026: no italics, sans quote, no rule under hero */
+*,*::before,*::after{font-style:normal}
+.quote blockquote{font-family:var(--body);font-weight:300;letter-spacing:-.01em}
+.hero+section{border-top:0}
