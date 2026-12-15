@@ -8,7 +8,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="David L.W. Casimes">
 <meta property="og:title" content="David L.W. Casimes">
-<meta property="og:description" content="Capitol Hill communicator: photography, video, design and writing for Congressman Brian Mast (FL-21).">
+<meta property="og:description" content="Photography, video, design and writing for Congressman Brian Mast (FL-21).">
 <meta property="og:url" content="https://davidlwcasimes-ui.github.io/">
 <meta property="og:image" content="https://davidlwcasimes-ui.github.io/img/og.png">
 <meta property="og:image:width" content="1200">
@@ -20,37 +20,33 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=9">
+<script>document.documentElement.className="js"</script>
+<link rel="stylesheet" href="styles.css?v=11">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23d1452f'/%3E%3Ctext x='16' y='21.5' text-anchor='middle' font-family='Georgia,serif' font-size='16' fill='%23ffffff'%3ED%3C/text%3E%3C/svg%3E">
 </head>
 <body>
+<div class="opener" id="opener">
+  <img class="op-sky" src="img/hero/sky-light.webp" alt="" width="2000" height="1333" fetchpriority="high">
+  <h1 class="op-name"><span class="n1"><i>David</i></span> <span class="n2"><i>L.W. Casimes</i></span></h1>
+  <img class="op-dome" src="img/hero/capitol.webp" alt="The U.S. Capitol dome from below, against a deep blue sky" width="2400" height="1599" fetchpriority="high">
+  <div class="op-fade" aria-hidden="true"></div>
+  <p class="op-credit">U.S. Capitol, April 2026. Photograph by David L.W. Casimes.</p>
+  <header class="masthead">
+    <a class="mark" href="index.html" aria-label="David L.W. Casimes, home">
+      <span class="bullets" aria-hidden="true"><i>D</i><i>L</i><i>W</i><i>C</i></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="work.html">Photo &amp; graphics</a>
+      <a href="experience.html">Experience</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+</div>
+
 <div class="wrap">
 
-<header class="masthead">
-  <a class="mark" href="index.html" aria-label="David L.W. Casimes, home">
-    <span class="bullets" aria-hidden="true"><i>D</i><i>L</i><i>W</i><i>C</i></span>
-    David L.W. Casimes
-  </a>
-  <nav aria-label="Main">
-    <a href="index.html" aria-current="page">Home</a>
-    <a href="work.html">Photo &amp; graphics</a>
-    <a href="experience.html">Experience</a>
-    <a href="index.html#contact">Contact</a>
-  </nav>
-</header>
-
-<section class="hero" style="border-top:0">
-  <div class="hero-text">
-    <h1>David L.W. Casimes</h1>
-    <p class="lede">Capitol Hill communicator</p>
-  </div>
-  <!-- Portrait: add img/headshot.jpg (portrait crop, about 4:5) and it appears here. Until then it stays hidden. -->
-  <figure class="portrait" hidden>
-    <img src="img/headshot.jpg" alt="David L.W. Casimes" onload="this.parentElement.hidden=false" onerror="this.parentElement.remove()">
-  </figure>
-</section>
-
-<section id="photo" aria-labelledby="photo-h">
+<section id="photo" class="first" aria-labelledby="photo-h">
   <div class="sec-head">
     <h2 id="photo-h">Photography</h2>
   </div>
@@ -250,7 +246,6 @@
   <div class="band-in">
     <div class="sec-head">
       <h2 id="video-h">Videos</h2>
-      <p>I shoot these from a helicopter over the district and cut them in Premiere.</p>
     </div>
     <div class="videos" id="videos"></div>
   </div>
@@ -351,6 +346,6 @@ var VIDEOS = [
   show(0);
 })();
 </script>
-<script src="site.js?v=4"></script>
+<script src="site.js?v=6"></script>
 </body>
 </html>

@@ -55,3 +55,24 @@ document.querySelectorAll('.work li').forEach(function (li) {
     b.setAttribute('aria-expanded', open ? 'true' : 'false');
   });
 });
+
+// Opener: start the entrance once both photo layers have loaded, then move the layers at different speeds on scroll.
+(function () {
+  var o = document.getElementById('opener');
+  if (!o) return;
+  var sky = o.querySelector('.op-sky'), dome = o.querySelector('.op-dome'), name = o.querySelector('.op-name');
+  function go() { o.classList.add('ready'); }
+  Promise.all([sky, dome].map(function (i) { return i.decode ? i.decode().catch(function () {}) : 0; })).then(go);
+  setTimeout(go, 2500);
+  if (matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  var tick = false;
+  function move() {
+    tick = false;
+    var y = Math.min(Math.max(scrollY, 0), o.offsetHeight);
+    sky.style.translate = '0 ' + y * 0.5 + 'px';
+    name.style.translate = '0 ' + y * 0.62 + 'px';
+    dome.style.translate = '0 ' + y * 0.18 + 'px';
+  }
+  addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(move); } }, { passive: true });
+  move();
+})();
