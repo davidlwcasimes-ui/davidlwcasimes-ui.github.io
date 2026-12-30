@@ -7,3 +7,5 @@ One static page on GitHub Pages, no build step.
 - `img/work/`: web-size images (1600px)
 
 The full version of the site (December 2026) is saved on the `full-site-dec-2026` branch.
+
+Each push to `main` republishes the site.
